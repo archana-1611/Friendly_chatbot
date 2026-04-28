@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friendly Assistant Chatbot</title>
+    <meta name="description" content="A friendly and helpful chatbot to answer your questions.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Background Blobs -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <div class="app-container">
+        <!-- Sidebar Section -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-sparkles"></i>
+                </div>
+                <h2>Aura AI</h2>
+            </div>
+            
+            <div class="sidebar-content">
+                <p class="welcome-text">Your intelligent, friendly, and visually stunning virtual assistant.</p>
+                
+                <div class="features-list">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+                        <div class="feature-text">
+                            <h3>Lightning Fast</h3>
+                            <p>Powered by Gemini 2.5 Flash</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-heart"></i></div>
+                        <div class="feature-text">
+                            <h3>Friendly Persona</h3>
+                            <p>Always here to brighten your day</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <div class="feature-text">
+                            <h3>Secure & Private</h3>
+                            <p>Your keys stay locally on your device</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-footer">
+                <p>Designed with ❤️ for you</p>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <div class="chat-container">
+        <!-- Chat Header -->
+        <header class="chat-header">
+            <div class="bot-profile">
+                <div class="bot-avatar">
+                    <i class="fa-solid fa-robot"></i>
+                    <div class="status-dot"></div>
+                </div>
+                <div class="bot-info">
+                    <h1>Aura</h1>
+                    <p>Your Friendly Assistant</p>
+                </div>
+            </div>
+            <button class="menu-btn" aria-label="Menu" id="theme-toggle">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </header>
+
+        <!-- Chat Messages Area -->
+        <main class="chat-box" id="chat-box">
+            <!-- Initial greeting message -->
+            <div class="message bot-message">
+                <div class="message-content">
+                    Hi there! 👋 I'm Aura. I'm so happy to meet you! How can I help you today?
+                </div>
+                <div class="message-time" id="initial-time"></div>
+            </div>
+        </main>
+
+        <!-- Chat Input Area -->
+        <footer class="chat-input-area">
+            <div class="input-wrapper">
+                <button class="action-btn" aria-label="Add attachment">
+                    <i class="fa-solid fa-paperclip"></i>
+                </button>
+                <input type="text" id="user-input" placeholder="Type a message..." autocomplete="off">
+                <button class="send-btn" id="send-btn" aria-label="Send message">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </div>
+        </footer>
+        </div>
+    </div>
+
+    <script type="module" src="/script.js"></script>
+</body>
+</html>
